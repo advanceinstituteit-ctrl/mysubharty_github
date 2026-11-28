@@ -1,0 +1,6 @@
+{
+  "name": "SVSU Campus",
+  "description": "Swami Vivekanand Subharti University student portal featuring a daily timetable, live attendance tracker, campus notices, and the complete categorized SVSU course catalog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">SVSU Campus</string>
+    <string name="university_full_name">Swami Vivekanand Subharti University</string>
+    <string name="university_location">Subhartipuram, Meerut</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_courses">Courses</string>
+    <string name="nav_notices">Notices</string>
+    <string name="section_attendance">Attendance Overview</string>
+    <string name="section_timetable">Daily Timetable</string>
+    <string name="section_recent_notices">Recent Notices</string>
+    <string name="action_view_all">View all</string>
+    <string name="action_manage_attendance">Subject breakdown</string>
+    <string name="status_attendance_healthy">Above 75% Requirement</string>
+    <string name="status_attendance_warning">Below 75% Threshold</string>
+    <string name="catalog_title">Academic Programs</string>
+    <string name="catalog_subtitle">Explore all 6 SVSU faculties &amp; degrees</string>
+    <string name="catalog_search_placeholder">Search MBBS, B.Tech, MBA, Law…</string>
+    <string name="catalog_filter_all">All Faculties</string>
+    <string name="catalog_filter_saved">Saved</string>
+    <string name="catalog_empty_title">No matching programs</string>
+    <string name="catalog_empty_subtitle">Try searching another degree, specialization, or clearing active filters.</string>
+    <string name="catalog_clear_filters">Reset filters</string>
+    <string name="notices_title">Campus Notice Board</string>
+    <string name="notices_subtitle">Official circulars, exams &amp; university updates</string>
+    <string name="notices_mark_all_read">Mark all read</string>
+    <string name="cd_campus_banner">Swami Vivekanand Subharti University campus courtyard</string>
+    <string name="cd_student_avatar">Student profile avatar</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_bookmark_program">Toggle bookmark for program</string>
+    <string name="cd_close_sheet">Close details</string>
+</resources>
